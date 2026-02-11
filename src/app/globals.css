@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900 antialiased transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer utilities {
+  .glass {
+    @apply border border-white/20 bg-white/80 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/80;
+  }
+
+  .pressable {
+    @apply transform-gpu transition duration-150 active:scale-95;
+  }
+}
